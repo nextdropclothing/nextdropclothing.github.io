@@ -1,0 +1,33 @@
+{
+  "name": "Rolex Daytona",
+  "price": 110,
+  "images": [
+    "/uploads/IMG_1733.jpeg",
+    "/uploads/IMG_1732.jpeg",
+    "/uploads/IMG_1731.jpeg",
+    "/uploads/IMG_1729.jpeg",
+    "/uploads/IMG_1727.jpeg",
+    "/uploads/IMG_1726.jpeg",
+    "/uploads/IMG_1725.jpeg",
+    "/uploads/IMG_1724.jpeg",
+    "/uploads/IMG_1721.jpeg",
+    "/uploads/IMG_1723.jpeg",
+    "/uploads/IMG_1722.jpeg",
+    "/uploads/IMG_1717.jpeg",
+    "/uploads/IMG_1714.jpeg",
+    "/uploads/IMG_1716.jpeg"
+  ],
+  "description": "Rolex Daytona Watches Face size 41mm \ncomes with box & Paperwork’s \n\n£110🔥🔥",
+  "departments": [
+    "accessories"
+  ],
+  "types": [
+    "watches"
+  ],
+  "availability": "available",
+  "new_arrival": false,
+  "offer": false,
+  "hidden": false,
+  "demo": false,
+  "date": "2026-11-29"
+}
