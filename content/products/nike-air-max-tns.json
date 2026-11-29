@@ -1,0 +1,25 @@
+{
+  "name": "NIKE AIR MAX TNS ",
+  "price": 60,
+  "images": [
+    "/uploads/IMG_2075.jpeg",
+    "/uploads/IMG_2073.jpeg",
+    "/uploads/IMG_2072.jpeg",
+    "/uploads/IMG_2071.jpeg",
+    "/uploads/IMG_2070.jpeg",
+    "/uploads/IMG_2069.jpeg"
+  ],
+  "description": "🔥NIKE AIR MAX TNS WITH FULL PACKAGING SIZES 6 TO 11\n\n£60🔥🔥\n1/2 DAYS DELIVERY🚛🔥🔥",
+  "departments": [
+    "men"
+  ],
+  "types": [
+    "trainers"
+  ],
+  "availability": "available",
+  "new_arrival": false,
+  "offer": false,
+  "hidden": false,
+  "demo": false,
+  "date": "2026-11-30"
+}
