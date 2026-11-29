@@ -1,0 +1,36 @@
+{
+  "name": "HUBLOT WATCHES ",
+  "price": 110,
+  "images": [
+    "/uploads/IMG_2030.jpeg",
+    "/uploads/IMG_2029.jpeg",
+    "/uploads/IMG_2028.jpeg",
+    "/uploads/IMG_2027.jpeg",
+    "/uploads/IMG_2026.jpeg",
+    "/uploads/IMG_2025.jpeg",
+    "/uploads/IMG_2024.jpeg",
+    "/uploads/IMG_2023.jpeg",
+    "/uploads/IMG_2022.jpeg",
+    "/uploads/IMG_2021.jpeg",
+    "/uploads/IMG_2020.jpeg",
+    "/uploads/IMG_2019-1.jpeg",
+    "/uploads/IMG_2018.jpeg",
+    "/uploads/IMG_2017.jpeg",
+    "/uploads/IMG_2016.jpeg",
+    "/uploads/IMG_2015.jpeg",
+    "/uploads/IMG_2014.jpeg"
+  ],
+  "description": "🔥HUBLOT WATCHES BOXED \n\n£110",
+  "departments": [
+    "accessories"
+  ],
+  "types": [
+    "watches"
+  ],
+  "availability": "available",
+  "new_arrival": false,
+  "offer": false,
+  "hidden": false,
+  "demo": false,
+  "date": "2026-11-29"
+}
