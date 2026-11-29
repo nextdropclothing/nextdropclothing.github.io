@@ -1,0 +1,28 @@
+{
+  "name": "ROLEX SUBMARINER ",
+  "price": 105,
+  "images": [
+    "/uploads/IMG_1922.jpeg",
+    "/uploads/IMG_1921.jpeg",
+    "/uploads/IMG_1920.jpeg",
+    "/uploads/IMG_1919.jpeg",
+    "/uploads/IMG_1918.jpeg",
+    "/uploads/IMG_1917.jpeg",
+    "/uploads/IMG_1916.jpeg",
+    "/uploads/IMG_1915.jpeg",
+    "/uploads/IMG_1914.jpeg"
+  ],
+  "description": "ROLEX SUBMARINER WITH BOX AND PAPER WORK ETC \n\n£105🔥🔥",
+  "departments": [
+    "accessories"
+  ],
+  "types": [
+    "watches"
+  ],
+  "availability": "available",
+  "new_arrival": false,
+  "offer": false,
+  "hidden": false,
+  "demo": false,
+  "date": "2026-11-29"
+}
