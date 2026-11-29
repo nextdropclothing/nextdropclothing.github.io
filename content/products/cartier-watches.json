@@ -1,0 +1,31 @@
+{
+  "name": "CARTIER WATCHES ",
+  "price": 125,
+  "images": [
+    "/uploads/IMG_1950.jpeg",
+    "/uploads/IMG_1744.jpeg",
+    "/uploads/IMG_1948.jpeg",
+    "/uploads/IMG_1742.jpeg",
+    "/uploads/IMG_1946.jpeg",
+    "/uploads/IMG_1740.jpeg",
+    "/uploads/IMG_1944.jpeg",
+    "/uploads/IMG_1942.jpeg",
+    "/uploads/IMG_1941.jpeg",
+    "/uploads/IMG_1736.jpeg",
+    "/uploads/IMG_1734.jpeg",
+    "/uploads/IMG_1936.jpeg"
+  ],
+  "description": "🔥CARTIER WATCHES \n\nWITH BOX AND PAPERWORK \n\n🔸£125",
+  "departments": [
+    "accessories"
+  ],
+  "types": [
+    "watches"
+  ],
+  "availability": "available",
+  "new_arrival": false,
+  "offer": false,
+  "hidden": false,
+  "demo": false,
+  "date": "2026-11-29"
+}
