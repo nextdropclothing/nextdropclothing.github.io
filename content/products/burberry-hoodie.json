@@ -1,0 +1,24 @@
+{
+  "name": "BURBERRY HOODIE ",
+  "price": 70,
+  "images": [
+    "/uploads/IMG_2064.jpeg",
+    "/uploads/IMG_2062.jpeg",
+    "/uploads/IMG_2061.jpeg",
+    "/uploads/IMG_2060.jpeg",
+    "/uploads/IMG_2059.jpeg"
+  ],
+  "description": "🔥BURBERRY HOODIE \nSIZES - SMALL TO XXL \n\n£70🔥🔥\n1/2 DAYS DELIVERY🚛🔥🔥",
+  "departments": [
+    "men"
+  ],
+  "types": [
+    "jumpers-hoodies"
+  ],
+  "availability": "available",
+  "new_arrival": true,
+  "offer": false,
+  "hidden": false,
+  "demo": false,
+  "date": "2026-11-30"
+}
