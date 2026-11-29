@@ -1,0 +1,25 @@
+{
+  "name": "CHANEL BAGS ",
+  "price": 100,
+  "images": [
+    "/uploads/IMG_2058.jpeg",
+    "/uploads/IMG_2057.jpeg",
+    "/uploads/IMG_2056.jpeg",
+    "/uploads/IMG_2055.jpeg",
+    "/uploads/IMG_2054.jpeg",
+    "/uploads/IMG_2053.jpeg"
+  ],
+  "description": "🔥CHANEL BAGS WITH FULL PACKAGING \n\n£100🔥🔥\n1/2 DAYS DELIVERY🚛🔥🔥",
+  "departments": [
+    "accessories"
+  ],
+  "types": [
+    "bags"
+  ],
+  "availability": "available",
+  "new_arrival": false,
+  "offer": false,
+  "hidden": false,
+  "demo": false,
+  "date": "2026-11-30"
+}
