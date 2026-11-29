@@ -1,0 +1,22 @@
+{
+  "name": "VALENTINO JUMPER",
+  "price": 40,
+  "images": [
+    "/uploads/IMG_1983.jpeg",
+    "/uploads/IMG_1981.jpeg",
+    "/uploads/IMG_1984.jpeg"
+  ],
+  "description": "WOMENS VALENTINO JUMPER\nXS to LARGE\n\n£40🔥🔥\n1/2 DAYS DELIVERY🚛 🔥🔥",
+  "departments": [
+    "women"
+  ],
+  "types": [
+    "jumpers-hoodies"
+  ],
+  "availability": "available",
+  "new_arrival": false,
+  "offer": false,
+  "hidden": false,
+  "demo": false,
+  "date": "2026-11-29"
+}
