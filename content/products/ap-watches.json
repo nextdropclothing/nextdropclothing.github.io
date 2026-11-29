@@ -1,0 +1,27 @@
+{
+  "name": "AP WATCHES",
+  "price": 125,
+  "images": [
+    "/uploads/IMG_1933.jpeg",
+    "/uploads/IMG_1935.jpeg",
+    "/uploads/IMG_1934.jpeg",
+    "/uploads/IMG_1932.jpeg",
+    "/uploads/IMG_1931.jpeg",
+    "/uploads/IMG_1930.jpeg",
+    "/uploads/IMG_1929.jpeg",
+    "/uploads/IMG_1928.jpeg"
+  ],
+  "description": "AP WATCHES WITH FULL PACKAGING ETC  \n\n£125🔥🔥",
+  "departments": [
+    "accessories"
+  ],
+  "types": [
+    "watches"
+  ],
+  "availability": "available",
+  "new_arrival": false,
+  "offer": false,
+  "hidden": false,
+  "demo": false,
+  "date": "2026-11-29"
+}
