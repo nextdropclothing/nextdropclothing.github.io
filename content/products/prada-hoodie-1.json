@@ -1,0 +1,25 @@
+{
+  "name": "PRADA HOODIE ",
+  "price": 75,
+  "images": [
+    "/uploads/IMG_2052.jpeg",
+    "/uploads/IMG_2051.jpeg",
+    "/uploads/IMG_2050.jpeg",
+    "/uploads/IMG_2048.jpeg",
+    "/uploads/IMG_2049.jpeg",
+    "/uploads/IMG_2047.jpeg"
+  ],
+  "description": "🔥PRADA HOODIE \nSIZES - SMALL TO XXL \n\n£75\n1/2 DAYS DELIVERY🚛🔥🔥",
+  "departments": [
+    "men"
+  ],
+  "types": [
+    "jumpers-hoodies"
+  ],
+  "availability": "available",
+  "new_arrival": false,
+  "offer": false,
+  "hidden": false,
+  "demo": false,
+  "date": "2026-11-30"
+}
