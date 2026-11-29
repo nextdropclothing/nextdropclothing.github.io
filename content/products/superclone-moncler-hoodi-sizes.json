@@ -1,10 +1,18 @@
 {
-  "name": "Superclone Moncler hoodi  Sizes",
+  "name": "Moncler hoodie ",
   "price": 80,
   "images": [
-    "/uploads/IMG_1925.jpeg"
+    "/uploads/IMG_1925.jpeg",
+    "/uploads/IMG_1924.jpeg",
+    "/uploads/IMG_1923.jpeg"
   ],
   "description": "Superclone Moncler hoodi \nSizes S to XXL\n\n£80 🔥🔥\n1/2 Days Delivery 🚛🔥🔥",
+  "departments": [
+    "men"
+  ],
+  "types": [
+    "jumpers-hoodies"
+  ],
   "availability": "available",
   "new_arrival": false,
   "offer": false,
