@@ -1,0 +1,24 @@
+{
+  "name": "ALO TRACKSUITS ",
+  "price": 70,
+  "images": [
+    "/uploads/IMG_2103.jpeg",
+    "/uploads/IMG_2104.jpeg",
+    "/uploads/IMG_2105.jpeg",
+    "/uploads/IMG_2102.jpeg"
+  ],
+  "description": "UNISEX ALO TRACKSUITS \nSIZES XS TO XL \n\n£70🔥🔥\n1/2 DAYS DELIVERY🚛🔥🔥",
+  "departments": [
+    "men",
+    "women"
+  ],
+  "types": [
+    "tracksuits"
+  ],
+  "availability": "available",
+  "new_arrival": false,
+  "offer": false,
+  "hidden": false,
+  "demo": false,
+  "date": "2026-11-30"
+}
