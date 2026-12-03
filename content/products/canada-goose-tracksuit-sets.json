@@ -1,13 +1,13 @@
 {
   "name": "Canada Goose Tracksuit Sets",
-  "price": 65,
+  "price": 75,
   "images": [
     "/uploads/IMG_6940.jpeg",
     "/uploads/IMG_6939.jpeg",
     "/uploads/IMG_6938.jpeg",
     "/uploads/IMG_9737.jpeg"
   ],
-  "description": "🔥 NEXTDROP – LIMITED TIME OFFER 🔥\n\nCanada Goose Tracksuit Sets\n\nSizes: S – XL\n\n£75 NOW £65 🔥🔥\n🚛 1–2 Days Delivery🔥🔥🔥",
+  "description": "🔥 NEXTDROP – LIMITED TIME OFFER 🔥\n\nCanada Goose Tracksuit Sets\n\nSizes: S – XL\n\n£75🔥🔥\n🚛 1–2 Days Delivery🔥🔥🔥",
   "departments": [
     "men",
     "women"
@@ -16,9 +16,8 @@
     "tracksuits"
   ],
   "availability": "available",
-  "new_arrival": true,
-  "offer": true,
-  "was_price": 75,
+  "new_arrival": false,
+  "offer": false,
   "hidden": false,
   "demo": false,
   "date": "2026-11-10"
