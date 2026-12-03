@@ -1,13 +1,13 @@
 {
   "name": "CANADA GOOSE GILLETS",
-  "price": 65,
+  "price": 80,
   "images": [
     "/uploads/IMG_1054.jpeg",
     "/uploads/IMG_1057.jpeg",
     "/uploads/IMG_1056.jpeg",
     "/uploads/IMG_1055.jpeg"
   ],
-  "description": "CANADA GOOSE GILLETS\nSIZES - SMALL TO XL\n\nWAS £80 NOW £65💥🔥\n1/2 DAYS DELIVERY🚛🔥🔥\n\nBlack Friday price until 30th November!🤩",
+  "description": "CANADA GOOSE GILLETS\nSIZES - SMALL TO XL\n\n£80🔥\n1/2 DAYS DELIVERY🚛🔥🔥",
   "departments": [
     "men"
   ],
@@ -16,8 +16,7 @@
   ],
   "availability": "available",
   "new_arrival": false,
-  "offer": true,
-  "was_price": 80,
+  "offer": false,
   "hidden": false,
   "demo": false,
   "date": "2026-11-25"
