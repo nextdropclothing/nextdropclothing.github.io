@@ -1,12 +1,12 @@
 {
   "name": "Oncloud jacket ",
-  "price": 60,
+  "price": 75,
   "images": [
     "/uploads/IMG_0875.jpeg",
     "/uploads/IMG_0877.jpeg",
     "/uploads/IMG_0876.jpeg"
   ],
-  "description": "Oncloud jacket Super clone \nSizes - Small to xxl \n\nWAS £75 NOW £60💥🔥\n1/2 Days Delivery 🚛🔥🔥\n\nBlack Friday price until 30th November!🤩",
+  "description": "Oncloud jacket Super clone \nSizes - Small to xxl \n\n£75🔥\n1/2 Days Delivery 🚛🔥🔥\n\nBlack Friday price until 30th November!🤩",
   "departments": [
     "men"
   ],
@@ -15,8 +15,7 @@
   ],
   "availability": "available",
   "new_arrival": false,
-  "offer": true,
-  "was_price": 75,
+  "offer": false,
   "hidden": false,
   "demo": false,
   "date": "2026-11-24"
