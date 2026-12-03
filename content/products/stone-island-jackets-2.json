@@ -1,12 +1,12 @@
 {
   "name": "Stone island jackets",
-  "price": 75,
+  "price": 110,
   "images": [
     "/uploads/IMG_0873.jpeg",
     "/uploads/IMG_0872.jpeg",
     "/uploads/IMG_0874.jpeg"
   ],
-  "description": "Stone island jackets\nSizes S to XXL\n\nWAS £110 NOW £75💥💥\n1/2 Days Delivery 🚛🔥🔥\n\nBlack Friday price until 30th November!🤩",
+  "description": "Stone island jackets\nSizes S to XXL\n\n£110\n1/2 Days Delivery 🚛🔥🔥",
   "departments": [
     "men"
   ],
@@ -15,8 +15,7 @@
   ],
   "availability": "available",
   "new_arrival": false,
-  "offer": true,
-  "was_price": 110,
+  "offer": false,
   "hidden": false,
   "demo": false,
   "date": "2026-11-24"
