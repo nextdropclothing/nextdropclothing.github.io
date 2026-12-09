@@ -1,6 +1,6 @@
 {
   "name": "ASICS GEL Trainers ",
-  "price": 55,
+  "price": 49,
   "images": [
     "/uploads/IMG_0442.jpeg",
     "/uploads/IMG_0438.jpeg",
@@ -16,7 +16,7 @@
     "/uploads/IMG_0432.jpeg",
     "/uploads/IMG_0431.jpeg"
   ],
-  "description": "SUPER CLONE ASICS GEL COME WITH BOX ETC\n SIZES 7 TO 11\n\nWAS £65 NOW £55 💥🔥\n1/2 DAYS DELIVERY🚛🔥🔥\n\nBlack Friday price until 30th November!🤩",
+  "description": "SUPER CLONE ASICS GEL COME WITH BOX ETC\n SIZES 7 TO 11\n\n£65💥🔥\n1/2 DAYS DELIVERY🚛🔥🔥\n\nBlack Friday price until 30th November!🤩",
   "departments": [
     "men"
   ],
@@ -25,8 +25,7 @@
   ],
   "availability": "available",
   "new_arrival": false,
-  "offer": true,
-  "was_price": 65,
+  "offer": false,
   "hidden": false,
   "demo": false,
   "date": "2026-11-21"
