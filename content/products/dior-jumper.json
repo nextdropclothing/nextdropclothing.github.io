@@ -1,10 +1,10 @@
 {
   "name": "Dior jumper",
-  "price": 45,
+  "price": 65,
   "images": [
     "/uploads/IMG_9738.jpeg"
   ],
-  "description": "Dior jumper\nSize S/XXL\n\nWAS £65 NOW £45🤩🔥🔥\n1/2 Days Delivery 🚛🔥🔥\n\nBlack Friday price until 30th November!🤩",
+  "description": "Dior jumper\nSize S/XXL\n\n£65🔥🔥\n1/2 Days Delivery 🚛🔥🔥\n",
   "departments": [
     "men"
   ],
@@ -13,8 +13,7 @@
   ],
   "availability": "available",
   "new_arrival": false,
-  "offer": true,
-  "was_price": 65,
+  "offer": false,
   "hidden": false,
   "demo": false,
   "date": "2026-11-19"
