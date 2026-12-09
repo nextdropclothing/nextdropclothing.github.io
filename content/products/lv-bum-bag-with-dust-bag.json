@@ -1,6 +1,6 @@
 {
   "name": "Lv bum bag with dust bag  ",
-  "price": 35,
+  "price": 65,
   "images": [
     "/uploads/IMG_0465.jpeg",
     "/uploads/IMG_0464.jpeg",
@@ -8,7 +8,7 @@
     "/uploads/IMG_0462.jpeg",
     "/uploads/IMG_0461.jpeg"
   ],
-  "description": "Lv bum bag with dust bag  \n\nWAS £65 NOW £35💥🔥\n1/2 Days Delivery 🚛🔥🔥\n\nBlack Friday price until 30th November!🤩",
+  "description": "Lv bum bag with dust bag  \n\n£65💥🔥\n1/2 Days Delivery 🚛🔥🔥\n\nBlack Friday price until 30th November!🤩",
   "departments": [
     "accessories"
   ],
@@ -17,8 +17,7 @@
   ],
   "availability": "available",
   "new_arrival": false,
-  "offer": true,
-  "was_price": 65,
+  "offer": false,
   "hidden": false,
   "demo": false,
   "date": "2026-11-21"
