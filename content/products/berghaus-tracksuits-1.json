@@ -1,12 +1,12 @@
 {
   "name": "Berghaus tracksuits ",
-  "price": 50,
+  "price": 65,
   "images": [
     "/uploads/IMG_0460.jpeg",
     "/uploads/IMG_0459.jpeg",
     "/uploads/IMG_0458.jpeg"
   ],
-  "description": "Berghaus tracksuits \nSizes S to XL\n\nWAS £65 NOW £50💥🔥\n1/2 Days Delivery 🚛 🔥🔥\n\nBlack Friday price until 30th November!🤩",
+  "description": "Berghaus tracksuits \nSizes S to XL\n\n£65💥🔥\n1/2 Days Delivery 🚛 🔥🔥\n\nBlack Friday price until 30th November!🤩",
   "departments": [
     "men"
   ],
@@ -15,8 +15,7 @@
   ],
   "availability": "available",
   "new_arrival": false,
-  "offer": true,
-  "was_price": 65,
+  "offer": false,
   "hidden": false,
   "demo": false,
   "date": "2026-11-21"
