@@ -1,6 +1,6 @@
 {
   "name": "ON CLOUD TRAINERS",
-  "price": 45,
+  "price": 60,
   "images": [
     "/uploads/IMG_9580-1.jpeg",
     "/uploads/IMG_9579-1.jpeg",
@@ -11,7 +11,7 @@
     "/uploads/IMG_9576.jpeg",
     "/uploads/IMG_9575.jpeg"
   ],
-  "description": "MENS ON CLOUD TRAINERS\nSIZES 7 TO 12\n\nWAS £60 NOW £45🤩🔥\n1/2 DAYS DELIVERY🚛🔥🔥\n\nBlack Friday price until 30th November!🤩",
+  "description": "MENS ON CLOUD TRAINERS\nSIZES 7 TO 12\n\n£60🤩🔥\n1/2 DAYS DELIVERY🚛🔥🔥",
   "departments": [
     "men"
   ],
@@ -20,8 +20,8 @@
   ],
   "availability": "available",
   "new_arrival": false,
-  "offer": true,
-  "was_price": 60,
+  "offer": false,
+  "was_price": 21,
   "hidden": false,
   "demo": false,
   "date": "2026-11-18"
