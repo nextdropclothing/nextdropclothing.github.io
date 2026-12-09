@@ -1,0 +1,22 @@
+{
+  "name": "QC TRACKSUITS ",
+  "price": 60,
+  "images": [
+    "/uploads/IMG_2906.jpeg",
+    "/uploads/IMG_2905.jpeg",
+    "/uploads/IMG_2904.jpeg"
+  ],
+  "description": "QC TRACKSUITS \nSizes - SMALL - XXL\n\n£60🔥🔥\n1/2 DAYS DELIVERY🚛🔥🔥",
+  "departments": [
+    "men"
+  ],
+  "types": [
+    "tracksuits"
+  ],
+  "availability": "available",
+  "new_arrival": false,
+  "offer": false,
+  "hidden": false,
+  "demo": false,
+  "date": "2026-12-09"
+}
