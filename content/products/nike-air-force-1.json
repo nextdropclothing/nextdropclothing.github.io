@@ -1,0 +1,26 @@
+{
+  "name": "NIKE  AIR FORCE 1 ",
+  "price": 60,
+  "images": [
+    "/uploads/IMG_0624.jpeg",
+    "/uploads/IMG_0623.jpeg",
+    "/uploads/IMG_0622.jpeg",
+    "/uploads/IMG_0621.jpeg",
+    "/uploads/IMG_0620.jpeg",
+    "/uploads/IMG_0619.jpeg"
+  ],
+  "description": "NIKE MENS/ WOMEN AIR FORCE 1 COME WITH BOX ETC \nSIZES 3 TO 10 \n\n£60🔥🔥\n1/2 days delivery 🚛🔥🔥",
+  "departments": [
+    "men",
+    "women"
+  ],
+  "types": [
+    "trainers"
+  ],
+  "availability": "available",
+  "new_arrival": false,
+  "offer": false,
+  "hidden": false,
+  "demo": false,
+  "date": "2026-12-09"
+}
