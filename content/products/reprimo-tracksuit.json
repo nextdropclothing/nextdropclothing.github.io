@@ -1,13 +1,13 @@
 {
   "name": "Reprimo tracksuit ",
-  "price": 55,
+  "price": 65,
   "images": [
     "/uploads/IMG_9574.jpeg",
     "/uploads/IMG_9573.jpeg",
     "/uploads/IMG_9572.jpeg",
     "/uploads/IMG_9571.jpeg"
   ],
-  "description": "Reprimo tracksuit \nsize - Small to XL\n\nWAS £65 NOW £55 🤩🔥\n1/2 Days Delivery 🚛🔥🔥\n\nBlack Friday price until 30th November!🤩",
+  "description": "Reprimo tracksuit \nsize - Small to XL\n\n£65 🤩🔥\n1/2 Days Delivery 🚛🔥🔥\n\nBlack Friday price until 30th November!🤩",
   "departments": [
     "men"
   ],
@@ -15,9 +15,8 @@
     "tracksuits"
   ],
   "availability": "available",
-  "new_arrival": true,
-  "offer": true,
-  "was_price": 65,
+  "new_arrival": false,
+  "offer": false,
   "hidden": false,
   "demo": false,
   "date": "2026-11-18"
