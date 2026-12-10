@@ -1,0 +1,23 @@
+{
+  "name": "MONCLER LADIES LONG COAT",
+  "price": 80,
+  "images": [
+    "/uploads/IMG_2924.jpeg",
+    "/uploads/IMG_2922.jpeg",
+    "/uploads/IMG_2923.jpeg",
+    "/uploads/IMG_2925.jpeg"
+  ],
+  "description": "MONCLER LADIES LONG COAT\nSize: Small to XL\n\n£80🔥🔥\n1/2 DAYS DELIVERY🚛🔥🔥",
+  "departments": [
+    "women"
+  ],
+  "types": [
+    "jackets"
+  ],
+  "availability": "available",
+  "new_arrival": false,
+  "offer": false,
+  "hidden": false,
+  "demo": false,
+  "date": "2026-12-10"
+}
