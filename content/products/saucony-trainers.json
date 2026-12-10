@@ -1,0 +1,23 @@
+{
+  "name": "Saucony trainers",
+  "price": 65,
+  "images": [
+    "/uploads/IMG_2938.jpeg",
+    "/uploads/IMG_2941.jpeg",
+    "/uploads/IMG_2942.jpeg",
+    "/uploads/IMG_2939.jpeg"
+  ],
+  "description": "SupercloneWomens \nSaucony trainers\nUk Sizes   Uk 2 to uk 7\n\n£65🔥🔥\n1/2 Days Delivery 🚛🔥🔥",
+  "departments": [
+    "women"
+  ],
+  "types": [
+    "trainers"
+  ],
+  "availability": "available",
+  "new_arrival": false,
+  "offer": false,
+  "hidden": false,
+  "demo": false,
+  "date": "2026-12-10"
+}
