@@ -1,0 +1,22 @@
+{
+  "name": "Channel bag ",
+  "price": 70,
+  "images": [
+    "/uploads/IMG_2933.jpeg",
+    "/uploads/IMG_2932.jpeg",
+    "/uploads/IMG_2931.jpeg"
+  ],
+  "description": "Channel bag with box dustbag and paper work\n\n£70🔥🔥\n1/2 Days Delivery 🚛🔥🔥",
+  "departments": [
+    "accessories"
+  ],
+  "types": [
+    "bags"
+  ],
+  "availability": "available",
+  "new_arrival": false,
+  "offer": false,
+  "hidden": false,
+  "demo": false,
+  "date": "2026-12-10"
+}
