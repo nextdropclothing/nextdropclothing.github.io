@@ -1,0 +1,25 @@
+{
+  "name": "LV BRACELET",
+  "price": 50,
+  "images": [
+    "/uploads/IMG_3035.jpeg",
+    "/uploads/IMG_3034.jpeg",
+    "/uploads/IMG_3032.jpeg",
+    "/uploads/IMG_3031.jpeg",
+    "/uploads/IMG_3030.jpeg",
+    "/uploads/IMG_3033.jpeg"
+  ],
+  "description": "🔥LV BRACELET BOXED \n\n£50🔥🔥\n1/2 DAYS DELIVERY🚛 🔥🔥",
+  "departments": [
+    "accessories"
+  ],
+  "types": [
+    "jewellery"
+  ],
+  "availability": "available",
+  "new_arrival": false,
+  "offer": false,
+  "hidden": false,
+  "demo": false,
+  "date": "2026-12-11"
+}
