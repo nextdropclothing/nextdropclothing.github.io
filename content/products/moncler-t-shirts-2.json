@@ -8,7 +8,7 @@
     "/uploads/IMG_8654.jpeg",
     "/uploads/IMG_8651.jpeg"
   ],
-  "description": "Superclone Moncler t shirts \nSizes S to XXL\n\nWAS £60 NOW £50🤩🔥\n1/2 Days Delivery 🚛🔥🔥\n\nBlack Friday price until 30th November!🤩",
+  "description": "Superclone Moncler t shirts \nSizes S to XXL\n\n £60 🤩🔥\n1/2 Days Delivery 🚛🔥🔥",
   "departments": [
     "men"
   ],
@@ -17,8 +17,7 @@
   ],
   "availability": "available",
   "new_arrival": false,
-  "offer": true,
-  "was_price": 60,
+  "offer": false,
   "hidden": false,
   "demo": false,
   "date": "2026-11-14"
