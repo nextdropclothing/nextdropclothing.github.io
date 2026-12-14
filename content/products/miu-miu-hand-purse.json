@@ -1,6 +1,6 @@
 {
   "name": "MIU MIU HAND PURSE ",
-  "price": 70,
+  "price": 95,
   "images": [
     "/uploads/IMG_8640.jpeg",
     "/uploads/IMG_8643.jpeg",
@@ -9,7 +9,7 @@
     "/uploads/IMG_8639.jpeg",
     "/uploads/IMG_8638.jpeg"
   ],
-  "description": "🔥MIU MIU HAND PURSE BOXED AVAILABLE \n\nWAS £95 NOW £70🤩🔥\n1-2 Days delivery 🚚🔥🔥\n\nBlack Friday price until 30th November!🤩",
+  "description": "🔥MIU MIU HAND PURSE BOXED AVAILABLE \n\n£95 🤩🔥\n1-2 Days delivery 🚚🔥🔥\n\n",
   "departments": [
     "accessories"
   ],
@@ -18,8 +18,7 @@
   ],
   "availability": "available",
   "new_arrival": false,
-  "offer": true,
-  "was_price": 95,
+  "offer": false,
   "hidden": false,
   "demo": false,
   "date": "2026-11-14"
