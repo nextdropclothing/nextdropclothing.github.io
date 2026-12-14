@@ -1,11 +1,11 @@
 {
   "name": "Nike 3 pcs men’s set",
-  "price": 60,
+  "price": 70,
   "images": [
     "/uploads/IMG_8877.jpeg",
     "/uploads/IMG_8876.jpeg"
   ],
-  "description": "Nike 3 pcs men’s set \nSizes M/L/XL\n\nWAS £70 NOW £60🤩🔥\n1/2 DAYS DELIVERY🚛 🔥🔥\n\nBlack Friday price until 30th November!🤩",
+  "description": "Nike 3 pcs men’s set \nSizes M/L/XL\n\n£70🤩🔥\n1/2 DAYS DELIVERY🚛 🔥🔥",
   "departments": [
     "men"
   ],
@@ -14,8 +14,7 @@
   ],
   "availability": "available",
   "new_arrival": false,
-  "offer": true,
-  "was_price": 70,
+  "offer": false,
   "hidden": false,
   "demo": false,
   "date": "2026-11-15"
