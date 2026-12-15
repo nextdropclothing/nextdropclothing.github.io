@@ -1,0 +1,24 @@
+{
+  "name": "Prada Long Jacket ",
+  "price": 125,
+  "images": [
+    "/uploads/IMG_3372.jpeg",
+    "/uploads/IMG_3371.jpeg",
+    "/uploads/IMG_3370.jpeg",
+    "/uploads/IMG_3369.jpeg",
+    "/uploads/IMG_3368.jpeg"
+  ],
+  "description": "New Prada Long Jacket \nSizing: Small - XXL\n\n🖤 Sleek padded design with a luxury finish\n✨ Signature Prada badge & branded hardware\n🧥 Adjustable hood with zip pocket detailing\n\n£125🔥🔥\n1/2 Days Delivery 🚛 🔥🔥",
+  "departments": [
+    "men"
+  ],
+  "types": [
+    "jackets"
+  ],
+  "availability": "available",
+  "new_arrival": false,
+  "offer": false,
+  "hidden": false,
+  "demo": false,
+  "date": "2026-12-15"
+}
