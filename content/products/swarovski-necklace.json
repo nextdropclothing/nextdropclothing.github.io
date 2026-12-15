@@ -1,0 +1,23 @@
+{
+  "name": "SWAROVSKI NECKLACE ",
+  "price": 55,
+  "images": [
+    "/uploads/IMG_3307.jpeg",
+    "/uploads/IMG_3306.jpeg",
+    "/uploads/IMG_3305.jpeg",
+    "/uploads/IMG_3304.jpeg"
+  ],
+  "description": "🔥SWAROVSKI NECKLACE WITH FULL PACKAGING \n\n£55🔥🔥\n1/2 DAYS DELIVERY🚛🔥🔥",
+  "departments": [
+    "accessories"
+  ],
+  "types": [
+    "jewellery"
+  ],
+  "availability": "available",
+  "new_arrival": false,
+  "offer": false,
+  "hidden": false,
+  "demo": false,
+  "date": "2026-12-15"
+}
