@@ -1,0 +1,23 @@
+{
+  "name": "ALO JACKETS ",
+  "price": 70,
+  "images": [
+    "/uploads/IMG_3348.jpeg",
+    "/uploads/IMG_3349.jpeg",
+    "/uploads/IMG_3350.jpeg",
+    "/uploads/IMG_3351.jpeg"
+  ],
+  "description": "MENS ALO JACKETS \nSIZES S TO XXL \n\n£70🔥🔥\n1/2 DAYS DELIVERY🚛🔥🔥",
+  "departments": [
+    "men"
+  ],
+  "types": [
+    "jackets"
+  ],
+  "availability": "available",
+  "new_arrival": false,
+  "offer": false,
+  "hidden": false,
+  "demo": false,
+  "date": "2026-12-15"
+}
