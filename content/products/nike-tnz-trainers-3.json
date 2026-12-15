@@ -1,0 +1,23 @@
+{
+  "name": "NIKE TNZ TRAINERS",
+  "price": 60,
+  "images": [
+    "/uploads/IMG_3303.jpeg",
+    "/uploads/IMG_3302.jpeg",
+    "/uploads/IMG_3301.jpeg",
+    "/uploads/IMG_3300.jpeg"
+  ],
+  "description": "SUPER CLONE NIKE TNZ TRAINERS BOXED\nSIZE 6/7/8/9/10/11\n\n£60🔥🔥\n1/2 DAYS DELIVERY🚛🔥🔥",
+  "departments": [
+    "men"
+  ],
+  "types": [
+    "trainers"
+  ],
+  "availability": "available",
+  "new_arrival": false,
+  "offer": false,
+  "hidden": false,
+  "demo": false,
+  "date": "2026-12-15"
+}
