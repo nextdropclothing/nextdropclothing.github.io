@@ -1,0 +1,21 @@
+{
+  "name": "Under Armour Tracksuits",
+  "price": 55,
+  "images": [
+    "/uploads/IMG_3385.jpeg",
+    "/uploads/IMG_3384.jpeg"
+  ],
+  "description": "NEW Under Armour Tracksuits – \n📏 Sizes S–XXL\n\n£55🔥🔥\n1/2 Days Delivery 🚛🔥🔥\n\n🔥 Sporty design with an athletic edge\n💪 Comfortable fit, perfect for everyday wear",
+  "departments": [
+    "men"
+  ],
+  "types": [
+    "tracksuits"
+  ],
+  "availability": "available",
+  "new_arrival": false,
+  "offer": false,
+  "hidden": false,
+  "demo": false,
+  "date": "2026-12-15"
+}
