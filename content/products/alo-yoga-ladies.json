@@ -1,12 +1,12 @@
 {
   "name": "ALO YOGA 3PCS SET",
-  "price": 65,
+  "price": 80,
   "images": [
     "/uploads/IMG_8407.jpeg",
     "/uploads/IMG_8406.jpeg",
     "/uploads/IMG_8405.jpeg"
   ],
-  "description": "ALO YOGA LADIES 3PC SET 🖤\n\n📏 Sizes: Small – XL\n\n£80 NOW £65 🤩🔥\n🚛 1–2 DAYS DELIVERY🔥🔥\n\nBlack Friday price until 30th November!🤩",
+  "description": "ALO YOGA LADIES 3PC SET 🖤\n\n📏 Sizes: Small – XL\n\n£80 🤩🔥\n🚛 1–2 DAYS DELIVERY🔥🔥",
   "departments": [
     "women"
   ],
@@ -14,9 +14,9 @@
     "sets"
   ],
   "availability": "available",
-  "new_arrival": true,
-  "offer": true,
-  "was_price": 80,
+  "new_arrival": false,
+  "offer": false,
+  "was_price": 21,
   "hidden": false,
   "demo": false,
   "date": "2026-11-13"
