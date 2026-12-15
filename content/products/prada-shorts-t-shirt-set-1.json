@@ -1,0 +1,24 @@
+{
+  "name": "PRADA SHORTS & T-SHIRT SET",
+  "price": 60,
+  "images": [
+    "/uploads/IMG_3324.jpeg",
+    "/uploads/IMG_3323.jpeg",
+    "/uploads/IMG_3322.jpeg",
+    "/uploads/IMG_3321.jpeg"
+  ],
+  "description": "PRADA SHORTS & T-SHIRT \nSizes - M to XXL\nFull set\n\nWAS £90 NOW £60💥🔥\n1/2 Days Delivery 🚛🔥🔥\n\n👀 Christmas deal – limited time only! Don’t miss out! 📲",
+  "departments": [
+    "men"
+  ],
+  "types": [
+    "shorts"
+  ],
+  "availability": "available",
+  "new_arrival": false,
+  "offer": true,
+  "was_price": 90,
+  "hidden": false,
+  "demo": false,
+  "date": "2026-12-15"
+}
