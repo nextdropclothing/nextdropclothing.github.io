@@ -1,13 +1,13 @@
 {
   "name": "PRADA JUMPER",
-  "price": 50,
+  "price": 70,
   "images": [
     "/uploads/IMG_7894.jpeg",
     "/uploads/IMG_7893.jpeg",
     "/uploads/IMG_7892.jpeg",
     "/uploads/IMG_7895.jpeg"
   ],
-  "description": "SALE 🔥\n\n🌟 WAS £70 NOW £50\n\nPRADA JUMPER IN MEDIUM & LARGE\n\n\n🤩£50🔥🔥\n1/2 DAYS DELIVERY🚛🔥🔥",
+  "description": "PRADA JUMPER IN MEDIUM & LARGE\n\n\n£70🔥🔥\n1/2 DAYS DELIVERY🚛🔥🔥",
   "departments": [
     "men"
   ],
@@ -16,8 +16,7 @@
   ],
   "availability": "available",
   "new_arrival": false,
-  "offer": true,
-  "was_price": 70,
+  "offer": false,
   "hidden": false,
   "demo": false,
   "date": "2026-11-11"
