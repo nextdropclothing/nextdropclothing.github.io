@@ -1,0 +1,24 @@
+{
+  "name": "Moncler swim shorts ",
+  "price": 45,
+  "images": [
+    "/uploads/IMG_3333.jpeg",
+    "/uploads/IMG_3332.jpeg",
+    "/uploads/IMG_3331.jpeg",
+    "/uploads/IMG_3330.jpeg",
+    "/uploads/IMG_3329.jpeg"
+  ],
+  "description": "Clone Moncler swim shorts \nSizes - S - XXL\n\n£45🔥🔥\n1/2 Days Delivery 🚛🔥🔥",
+  "departments": [
+    "men"
+  ],
+  "types": [
+    "shorts"
+  ],
+  "availability": "available",
+  "new_arrival": false,
+  "offer": false,
+  "hidden": false,
+  "demo": false,
+  "date": "2026-12-15"
+}
