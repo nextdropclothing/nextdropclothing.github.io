@@ -1,0 +1,25 @@
+{
+  "name": "Prada jackets  ",
+  "price": 85,
+  "images": [
+    "/uploads/IMG_2873-1.jpeg",
+    "/uploads/IMG_2871-1.jpeg",
+    "/uploads/IMG_2867-1.jpeg",
+    "/uploads/IMG_2865-1.jpeg",
+    "/uploads/IMG_2864-1.jpeg",
+    "/uploads/IMG_2863-1.jpeg"
+  ],
+  "description": "Superclone Prada jackets  \nSizing: Small - XXL \n\n£85🔥🔥\n1/2 Days Delivery 🚛🔥🔥",
+  "departments": [
+    "men"
+  ],
+  "types": [
+    "jackets"
+  ],
+  "availability": "available",
+  "new_arrival": false,
+  "offer": false,
+  "hidden": false,
+  "demo": false,
+  "date": "2026-12-15"
+}
