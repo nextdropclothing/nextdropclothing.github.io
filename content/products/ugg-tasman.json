@@ -1,6 +1,6 @@
 {
   "name": "UGG TASMAN",
-  "price": 35,
+  "price": 45,
   "images": [
     "/uploads/IMG_8744.jpeg",
     "/uploads/IMG_8745.jpeg",
@@ -13,7 +13,7 @@
     "/uploads/IMG_8732.jpeg",
     "/uploads/IMG_8733.jpeg"
   ],
-  "description": "SUPERCLONE WOMENS UGG TASMAN🤩\n \nSIZES 36 TO 41 \n\nWAS £45 NOW £35 🤩🔥\n1/2 DAYS DELIVERY🚛 🔥🔥\n\nBlack Friday price until 30th November!🤩",
+  "description": "SUPERCLONE WOMENS UGG TASMAN🤩\n \nSIZES 36 TO 41 \n\n£45 🤩🔥\n1/2 DAYS DELIVERY🚛 🔥🔥\n",
   "departments": [
     "women"
   ],
@@ -22,8 +22,7 @@
   ],
   "availability": "available",
   "new_arrival": false,
-  "offer": true,
-  "was_price": 45,
+  "offer": false,
   "hidden": false,
   "demo": false,
   "date": "2026-11-14"
