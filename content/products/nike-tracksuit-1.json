@@ -1,0 +1,20 @@
+{
+  "name": "Nike tracksuit",
+  "price": 70,
+  "images": [
+    "/uploads/IMG_3364.jpeg"
+  ],
+  "description": "Nike tracksuit\nSizes  S/M/L/XL\n\n£70🔥🔥\n1/2 Days Delivery 🚛🔥🔥",
+  "departments": [
+    "men"
+  ],
+  "types": [
+    "tracksuits"
+  ],
+  "availability": "available",
+  "new_arrival": false,
+  "offer": false,
+  "hidden": false,
+  "demo": false,
+  "date": "2026-12-15"
+}
