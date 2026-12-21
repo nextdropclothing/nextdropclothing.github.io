@@ -1,0 +1,24 @@
+{
+  "name": "LV JUMPERS",
+  "price": 65,
+  "images": [
+    "/uploads/IMG_3807.jpeg",
+    "/uploads/IMG_3808.jpeg",
+    "/uploads/IMG_3809.jpeg",
+    "/uploads/IMG_3810.jpeg",
+    "/uploads/IMG_3811.jpeg"
+  ],
+  "description": "🔥LV JUMPERS\nSIZES - SMALL TO XXL\n\n£65🔥🔥\n1/2 DAYS DELIVERY🚛🔥🔥",
+  "departments": [
+    "men"
+  ],
+  "types": [
+    "jumpers-hoodies"
+  ],
+  "availability": "available",
+  "new_arrival": false,
+  "offer": false,
+  "hidden": false,
+  "demo": false,
+  "date": "2026-12-21"
+}
