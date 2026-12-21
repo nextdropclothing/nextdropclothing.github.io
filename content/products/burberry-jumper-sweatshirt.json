@@ -1,0 +1,23 @@
+{
+  "name": "BURBERRY JUMPER / SWEATSHIRT",
+  "price": 60,
+  "images": [
+    "/uploads/IMG_3780.jpeg",
+    "/uploads/IMG_3779.jpeg",
+    "/uploads/IMG_3778.jpeg",
+    "/uploads/IMG_3777.jpeg"
+  ],
+  "description": "SUPER CLONE BURBERRY JUMPER / SWEATSHIRT\nSZ S-XXL \n\n£60🔥🔥\n1/2 DAYS DELIVERY🚛🔥🔥",
+  "departments": [
+    "men"
+  ],
+  "types": [
+    "jumpers-hoodies"
+  ],
+  "availability": "available",
+  "new_arrival": false,
+  "offer": false,
+  "hidden": false,
+  "demo": false,
+  "date": "2026-12-21"
+}
