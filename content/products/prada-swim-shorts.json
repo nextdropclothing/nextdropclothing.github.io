@@ -1,0 +1,24 @@
+{
+  "name": "Prada Swim shorts",
+  "price": 40,
+  "images": [
+    "/uploads/IMG_3716.jpeg",
+    "/uploads/IMG_3717.jpeg",
+    "/uploads/IMG_3718.jpeg",
+    "/uploads/IMG_3719.jpeg",
+    "/uploads/IMG_3720.jpeg"
+  ],
+  "description": "Prada Swim shorts\nSizes S/XXL\n\n£40🔥🔥\n1/2 Days Delivery 🚛🔥🔥",
+  "departments": [
+    "men"
+  ],
+  "types": [
+    "shorts"
+  ],
+  "availability": "available",
+  "new_arrival": false,
+  "offer": false,
+  "hidden": false,
+  "demo": false,
+  "date": "2026-12-21"
+}
