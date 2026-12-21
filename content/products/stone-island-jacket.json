@@ -1,0 +1,23 @@
+{
+  "name": "STONE ISLAND JACKET",
+  "price": 70,
+  "images": [
+    "/uploads/IMG_3835.jpeg",
+    "/uploads/IMG_3838.jpeg",
+    "/uploads/IMG_3837.jpeg",
+    "/uploads/IMG_3836.jpeg"
+  ],
+  "description": "STONE ISLAND JACKETS\nSIZES - SMALL TO 2XL\n\n£70🔥🔥\n1/2 DAYS DELIVERY🚛🔥🔥",
+  "departments": [
+    "men"
+  ],
+  "types": [
+    "jackets"
+  ],
+  "availability": "available",
+  "new_arrival": false,
+  "offer": false,
+  "hidden": false,
+  "demo": false,
+  "date": "2026-12-21"
+}
