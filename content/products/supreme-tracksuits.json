@@ -1,0 +1,23 @@
+{
+  "name": "Supreme Tracksuits ",
+  "price": 90,
+  "images": [
+    "/uploads/IMG_3961.jpeg",
+    "/uploads/IMG_3964.jpeg",
+    "/uploads/IMG_3963.jpeg",
+    "/uploads/IMG_3962.jpeg"
+  ],
+  "description": "Supreme Tracksuits \nSizes S - XL \n\n£90🔥🔥\n1-2 days delivery🚚🔥🔥",
+  "departments": [
+    "men"
+  ],
+  "types": [
+    "tracksuits"
+  ],
+  "availability": "available",
+  "new_arrival": false,
+  "offer": false,
+  "hidden": false,
+  "demo": false,
+  "date": "2026-12-22"
+}
