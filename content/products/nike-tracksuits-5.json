@@ -1,0 +1,25 @@
+{
+  "name": "NIKE TRACKSUITS",
+  "price": 65,
+  "images": [
+    "/uploads/IMG_3948-2.jpeg",
+    "/uploads/IMG_3943-1.jpeg",
+    "/uploads/IMG_3944-2.jpeg",
+    "/uploads/IMG_3945-2.jpeg",
+    "/uploads/IMG_3946-1.jpeg",
+    "/uploads/IMG_3947-2.jpeg"
+  ],
+  "description": "NIKE TRACKSUITS \nSZ - S-XL\n\n£65🔥🔥\n1/2 DAYS DELIVERY🚛🔥🔥",
+  "departments": [
+    "women"
+  ],
+  "types": [
+    "tracksuits"
+  ],
+  "availability": "available",
+  "new_arrival": false,
+  "offer": false,
+  "hidden": false,
+  "demo": false,
+  "date": "2026-12-22"
+}
