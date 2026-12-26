@@ -1,0 +1,23 @@
+{
+  "name": "LV Tees ",
+  "price": 50,
+  "images": [
+    "/uploads/IMG_4121-1.jpeg",
+    "/uploads/IMG_4123-1.jpeg",
+    "/uploads/IMG_4118-2.jpeg",
+    "/uploads/IMG_4120-1.jpeg"
+  ],
+  "description": "LV Tees \n\nSizing: Small - XXL \n\n£50🔥🔥\n1/2 Days Delivery 🚛🔥🔥",
+  "departments": [
+    "men"
+  ],
+  "types": [
+    "t-shirts"
+  ],
+  "availability": "available",
+  "new_arrival": false,
+  "offer": false,
+  "hidden": false,
+  "demo": false,
+  "date": "2026-12-26"
+}
