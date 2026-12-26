@@ -1,0 +1,25 @@
+{
+  "name": "LORO PIANA SHOES ",
+  "price": 130,
+  "images": [
+    "/uploads/IMG_4170-1.jpeg",
+    "/uploads/IMG_4172-1.jpeg",
+    "/uploads/IMG_4178-1.jpeg",
+    "/uploads/IMG_4183-1.jpeg",
+    "/uploads/IMG_4188-1.jpeg",
+    "/uploads/IMG_4192-1.jpeg"
+  ],
+  "description": "🔥LORO PIANA SHOES WITH FULL PACKAGING \nSIZES 7 TO 11\n\n£130🔥🔥\n1/2 DAYS DELIVERY🚛🔥🔥",
+  "departments": [
+    "men"
+  ],
+  "types": [
+    "trainers"
+  ],
+  "availability": "available",
+  "new_arrival": false,
+  "offer": false,
+  "hidden": false,
+  "demo": false,
+  "date": "2026-12-26"
+}
