@@ -1,0 +1,26 @@
+{
+  "name": "AMIRI HOODIES",
+  "price": 70,
+  "images": [
+    "/uploads/IMG_4156.jpeg",
+    "/uploads/IMG_4158-1.jpeg",
+    "/uploads/IMG_4157-1.jpeg",
+    "/uploads/IMG_4159-1.jpeg",
+    "/uploads/IMG_4162-1.jpeg",
+    "/uploads/IMG_4163-2.jpeg",
+    "/uploads/IMG_4164.jpeg"
+  ],
+  "description": "🔥AMIRI HOODIE \nSMALL TO XXL\n\n£70🔥🔥\n1/2 DAYS DELIVERY🚛🔥🔥",
+  "departments": [
+    "men"
+  ],
+  "types": [
+    "jumpers-hoodies"
+  ],
+  "availability": "available",
+  "new_arrival": false,
+  "offer": false,
+  "hidden": false,
+  "demo": false,
+  "date": "2026-12-26"
+}
