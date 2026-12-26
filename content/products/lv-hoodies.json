@@ -1,0 +1,23 @@
+{
+  "name": "LV HOODIES",
+  "price": 70,
+  "images": [
+    "/uploads/IMG_4199-1.jpeg",
+    "/uploads/IMG_4196-1.jpeg",
+    "/uploads/IMG_4198.jpeg",
+    "/uploads/IMG_4200-1.jpeg"
+  ],
+  "description": "🔥LV HOODIE \nSMALL TO XXL\n\n£70🔥🔥\n1/2 DAYS DELIVERY🚛🔥🔥",
+  "departments": [
+    "men"
+  ],
+  "types": [
+    "jumpers-hoodies"
+  ],
+  "availability": "available",
+  "new_arrival": false,
+  "offer": false,
+  "hidden": false,
+  "demo": false,
+  "date": "2026-12-26"
+}
